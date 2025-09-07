@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "customer_id": "customer123",
+      "api_key": "5e1e2587d3174e637085d012e2d09740ce4fc10e5d7e26ea1baa606f92bf36b7",
+      "status": "Active",
+      "issued_at": 1757244060,
+      "expires_at": 1765020060
+    }
+  ]
+}
